@@ -1,0 +1,6 @@
+{
+  "$schema": "https://railway.com/railway.schema.json",
+  "deploy": {
+    "startCommand": "java -jar build/libs/java-getting-started-gradle-1.0.0-SNAPSHOT.jar"
+  }
+}
